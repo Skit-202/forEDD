@@ -1,0 +1,97 @@
+*{
+    margin: auto;
+}
+
+body{
+    background-color: rgb(54, 54, 54);
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.frame1{
+    display: flex;
+    flex-direction: column;
+    margin: 15px;
+}
+.frame2{
+    display: flex;
+    flex-direction: column;
+    margin: 15px;
+}
+.frame3{
+    display: flex;
+    flex-direction: column;
+    margin: 15px;
+}
+
+img{
+    width: 300PX;
+    height: 200PX;
+}
+
+.frame4{
+    display: flex;
+    flex-direction: column;
+    margin: 15px;
+}
+
+.subframe1{
+display: flex;
+justify-content: center;
+flex-direction: row;
+width: 100%;
+}
+
+p{
+    margin: 10px;
+    padding: 5px;
+}
+
+div{
+    border: 3px solid black ;
+    border-radius: 9px;
+    width: 40%;
+}
+
+.donate{
+    background-color: rgb(40, 88, 193);
+    width: 50px;
+    height: 30px;
+    border-radius: 5px;
+    color: white;
+}
+
+.footer{
+    background-color: rgb(99, 99, 99);
+    border: 0px;
+    border-radius: 0%;
+    width: 100%;
+    padding: 10px;
+}
+
+nav{
+    width: 100%;
+    display: flex;
+}
+
+.navbutton{
+    background-color: rgb(40, 88, 193);
+    width: auto;
+    height: 30px;
+    border-radius: 5px;
+    color: white;
+    border: 0;
+}
+
+.navbutton:focus{
+    background-color: rgb(23, 51, 111);
+}
+
+@media screen and (max-width: 800px) {
+   div{
+    width: auto;
+   }
+
+}
